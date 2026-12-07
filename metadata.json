@@ -1,0 +1,6 @@
+{
+  "name": "LaPlata",
+  "description": "Gestor minimalista de finanzas personales para Cuba con soporte CUP/USD y tasa TRMI offline-first.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

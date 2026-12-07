@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LaPlata</string>
+    <string name="cd_refresh_rate">Actualizar tasa de cambio</string>
+    <string name="cd_add_transaction">Añadir transacción</string>
+    <string name="cd_delete_transaction">Eliminar transacción</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_month_selector">Seleccionar mes</string>
+    <string name="cd_currency_toggle">Cambiar moneda de visualización</string>
+    <string name="cd_backspace">Borrar dígito</string>
+</resources>
